@@ -191,3 +191,8 @@ worldcup-forecast-r/
 ## License
 
 No `LICENSE` file is in the repository yet. Add one before public release; see [docs/license_needed.md](docs/license_needed.md).
+
+
+## Local report viewer
+
+Open [docs/local-report-viewer.html](docs/local-report-viewer.html) in a browser, then choose a generated CSV from `outputs/`. It reads the selected file locally and does not upload it. Use the model card and validation documentation for interpretation.
